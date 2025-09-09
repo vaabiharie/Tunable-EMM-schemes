@@ -1,0 +1,13 @@
+ToDos:
+- Get the VM to work:
+	- write a .sh file to execute the benchmark class
+	- change benchmark class to return (print) raw values and plot those instead 
+		of directly plotting the data
+
+- Try with different (larger) datasets
+
+- Implement more efficient volume hiding technique (dprfMM)
+
+- leak less access pattern
+
+- look into implementing ORAM

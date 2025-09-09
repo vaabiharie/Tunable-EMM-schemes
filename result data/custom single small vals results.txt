@@ -1,0 +1,90 @@
+------ Tail Latency (ns) ------
+Engine: FPEMMEngine
+Bucket, p95 (micro sec), p99 (micro sec)
+1, 7005.20, 8742.60
+3, 7000.10, 8000.10
+4, 11001.40, 13000.30
+6, 13999.80, 20000.80
+7, 14999.90, 18999.40
+9, 15999.50, 20000.20
+Engine: EMMEngine
+Bucket, p95 (micro sec), p99 (micro sec)
+1, 7999.30, 7999.90
+3, 7999.90, 8999.90
+4, 11999.70, 15001.00
+6, 16055.40, 21000.30
+7, 15999.70, 21999.10
+9, 20970.60, 22995.00
+Results for scheme: QuadBRC
+Engine: FPEMMEngine
+IndexSizeBytes,ConstructTimeNS
+5987920,1317277100
+----
+PercentOfDomain,Average Query Time (sec)
+1,6.9994e-05
+3,9.983e-05
+4,0.000159975
+6,0.00015046
+7,0.000209666
+9,0.000200113
+----
+PercentOfDomain, Average Eval Time (sec)
+1,0.001405119
+3,0.002109801
+4,0.003821416
+6,0.005692334
+7,0.006080343
+9,0.007063639
+----
+PercentOfDomain,Average Result Count
+1,146.82
+3,243.64
+4,446.56
+6,649.2
+7,696.21
+9,805.78
+----
+PercentOfDomain,Average Result Decryption Time (sec)
+1,0.003771747
+3,0.006300819
+4,0.011520727
+6,0.016538154
+7,0.017706928
+9,0.020555586
+==============================================
+Engine: EMMEngine
+IndexSizeBytes,ConstructTimeNS
+5449680,1353980600
+----
+PercentOfDomain,Average Query Time (sec)
+1,3.0003e-05
+3,0.000139605
+4,0.000179904
+6,0.000169649
+7,0.000289963
+9,0.000200212
+----
+PercentOfDomain, Average Eval Time (sec)
+1,0.00141059
+3,0.002349855
+4,0.004340012
+6,0.006413726
+7,0.00684661
+9,0.008211681
+----
+PercentOfDomain,Average Result Count
+1,146.82
+3,243.64
+4,446.56
+6,649.2
+7,696.21
+9,805.78
+----
+PercentOfDomain,Average Result Decryption Time (sec)
+1,0.003809688
+3,0.006161332
+4,0.011320768
+6,0.01636908
+7,0.017576222
+9,0.02095451
+==============================================

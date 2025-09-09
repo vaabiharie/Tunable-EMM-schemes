@@ -1,0 +1,90 @@
+------ Tail Latency (ns) ------
+Engine: FPEMMEngine
+Bucket, p95 (micro sec), p99 (micro sec)
+1, 8999.20, 893084.20
+3, 11999.10, 897031.30
+4, 885406.50, 901024.50
+6, 897008.10, 901775.00
+7, 896034.60, 905591.00
+9, 898558.60, 903004.50
+Engine: FPEMMEngine_Save
+Bucket, p95 (micro sec), p99 (micro sec)
+1, 8999.60, 879999.10
+3, 12000.10, 891120.10
+4, 886845.00, 900024.60
+6, 865971.90, 896330.30
+7, 871129.00, 881036.00
+9, 880814.10, 901189.70
+Results for scheme: RangeBRC
+Engine: FPEMMEngine
+IndexSizeBytes,ConstructTimeNS
+273787776,65594853100
+----
+PercentOfDomain,Average Query Time (sec)
+1,5.0016e-05
+3,7.952e-05
+4,0.000119886
+6,0.000130149
+7,0.000150275
+9,9.002e-05
+----
+PercentOfDomain, Average Eval Time (sec)
+1,0.027318047
+3,0.028428007
+4,0.082628698
+6,0.092842396
+7,0.085073375
+9,0.138889995
+----
+PercentOfDomain,Average Result Count
+1,3067.84
+3,3180.09
+4,9333.44
+6,10409.21
+7,9490.34
+9,15618.91
+----
+PercentOfDomain,Average Result Decryption Time (sec)
+1,0.079929289
+3,0.082472246
+4,0.241397196
+6,0.26979749
+7,0.248432367
+9,0.405311858
+==============================================
+Engine: FPEMMEngine_Save
+IndexSizeBytes,ConstructTimeNS
+300828544,66002883000
+----
+PercentOfDomain,Average Query Time (sec)
+1,6.0022e-05
+3,6.9971e-05
+4,0.000109984
+6,0.000110615
+7,0.000150108
+9,0.000179748
+----
+PercentOfDomain, Average Eval Time (sec)
+1,0.026869108
+3,0.027972375
+4,0.082473777
+6,0.090635534
+7,0.082782155
+9,0.136563156
+----
+PercentOfDomain,Average Result Count
+1,3067.84
+3,3180.09
+4,9333.44
+6,10409.21
+7,9490.34
+9,15618.91
+----
+PercentOfDomain,Average Result Decryption Time (sec)
+1,0.078879173
+3,0.08232187
+4,0.240838477
+6,0.268202329
+7,0.244604736
+9,0.40342999
+==============================================
